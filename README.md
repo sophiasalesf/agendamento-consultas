@@ -68,3 +68,21 @@ As evidências de execução estão disponíveis na pasta `evidencias`.
 ## Observações
 
 O sistema utiliza dados fictícios, armazenamento em memória e simulação da validação de planos de saúde. Seu objetivo é acadêmico.
+
+## Documentação do projeto
+
+- [Relatório final do projeto (PDF)](docs/relatorio-final.pdf)
+- [Diagrama de classes (PNG)](docs/diagrama-classes.png)
+- [Diagrama de classes editável (Draw.io)](docs/diagrama-classes.drawio)
+
+## Autoras
+
+Projeto desenvolvido por:
+
+- Maria Clara Colaço da Costa ([@claracolaco](https://github.com/claracolaco))
+- Sophia Sales Fernandes ([@sophiasalesf](https://github.com/sophiasalesf))
+
+Trabalho desenvolvido para a disciplina de Teste de Software,
+do curso de Engenharia de Computação do IFPB — Campus Campina Grande,
+ministrada pelo professor Breno Romero Mendes de Araujo,
+no semestre 2026.2.

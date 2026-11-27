@@ -216,14 +216,6 @@ def test_cancelarConsultaInexistente(sistema, medico):
     assert medico.consultarDisponibilidade() == horariosOriginais
     assert medico.agenda.horariosReservados == []
 
-def test_cancelarConsultaInexistente(sistema, medico):
-    horariosOriginais = medico.consultarDisponibilidade()
-
-    assert sistema.cancelarConsulta(999) is False
-    assert sistema.listarConsultas() == []
-    assert medico.consultarDisponibilidade() == horariosOriginais
-    assert medico.agenda.horariosReservados == []
-
 def test_reagendarConsulta(sistema, paciente, medico):
     horarioOriginal = datetime(2030, 12, 10, 9, 0)
     novoHorario = datetime(2030, 12, 10, 10, 0)
